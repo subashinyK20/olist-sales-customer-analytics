@@ -1,0 +1,20 @@
+# Python virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local/cache files
+.cache/
+*.log
+
+# Environment / secrets
+.env
+.env.*
+
+# Raw source datasets
+data/raw/

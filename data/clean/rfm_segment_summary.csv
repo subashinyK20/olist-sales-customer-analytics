@@ -1,0 +1,7 @@
+rfm_segment,customers,avg_monetary,total_revenue,pct_of_customers,pct_of_revenue
+Loyal Customers,38551,127.08,4899007.07,40.6,31.1
+Needs Attention,22131,203.44,4502345.48,23.3,28.6
+Champions,10831,311.05,3368967.56,11.4,21.4
+At Risk,7607,187.24,1424347.25,8.0,9.1
+Big Spenders,2947,279.66,824167.64,3.1,5.2
+Lost / Churned,12916,55.49,716692.03,13.6,4.6

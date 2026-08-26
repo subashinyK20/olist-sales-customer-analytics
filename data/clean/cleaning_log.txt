@@ -1,0 +1,20 @@
+Raw row counts -> orders:99441 items:112650 payments:103886 reviews:99224 customers:99441 products:32951 sellers:3095
+Dropped 0 duplicate order rows
+Dropped 0 duplicate customer rows
+Order status breakdown:
+order_status
+delivered      96478
+shipped         1107
+canceled         625
+unavailable      609
+invoiced         314
+processing       301
+created            5
+approved           2
+Name: count, dtype: int64
+Dropped 0 order_item rows with missing/zero price
+Dropped 0 orders with no purchase timestamp
+order_total_value 99th percentile = 1063.32; 987 orders flagged as outliers (kept, flagged not deleted)
+
+Final fact_orders: 98666 rows, 95420 unique customers
+Date range: 2016-09-04 21:15:19 to 2018-09-03 09:06:57
